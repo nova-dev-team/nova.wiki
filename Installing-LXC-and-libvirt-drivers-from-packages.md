@@ -17,7 +17,7 @@ On **modern Fedora** :
 ```sh
 # with ROOT
 # installs lxc and templates
-yum install lxc lxc-templates lxc-libs
+dnf install lxc lxc-templates lxc-libs
 # installs libvirt drivers
-yum install libvirt-daemon-driver-lxc libvirt-daemon-lxc
+dnf install libvirt-daemon-driver-lxc libvirt-daemon-lxc
 ```

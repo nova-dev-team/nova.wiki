@@ -3,3 +3,4 @@ Welcome to the nova wiki!
 ## Table of contents
 
 1. [Compiling CRIU for checking point a process inside a container](Compiling-CRIU)
+2. [Installing LXC dependencies on worker machines](Installing-LXC-and-libvirt-drivers-from-packages)

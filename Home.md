@@ -5,3 +5,4 @@ Welcome to the nova wiki!
 1. [Compiling CRIU for checking point a process inside a container](Compiling-CRIU)
 2. [Installing LXC dependencies on worker machines](Installing-LXC-and-libvirt-drivers-from-packages)
 3. [About our C/R wrapper script](Using-CRIU-with-Tmux)
+4. [Configuring the DHCP settings of libvirt guests](Configuring-the-DHCP-settings-of-libvirt-guests)

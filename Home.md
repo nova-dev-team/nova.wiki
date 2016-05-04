@@ -7,3 +7,4 @@ Welcome to the nova wiki!
 3. [About our C/R wrapper script](Using-CRIU-with-Tmux)
 4. [Configuring the DHCP settings of libvirt guests](Configuring-the-DHCP-settings-of-libvirt-guests)
 5. [Manipulating the ARP table of the host machines](Manipulating-the-ARP-table-of-the-host-machines)
+6. [Tmux reference & cheat sheet](https://gist.github.com/MohamedAlaa/2961058)
